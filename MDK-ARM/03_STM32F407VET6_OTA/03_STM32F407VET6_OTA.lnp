@@ -20,6 +20,7 @@
 "03_stm32f407vet6_ota\stm32f4xx_hal.o"
 "03_stm32f407vet6_ota\stm32f4xx_hal_exti.o"
 "03_stm32f407vet6_ota\system_stm32f4xx.o"
+"03_stm32f407vet6_ota\bootloader.o"
 --library_type=microlib --strict --scatter "03_STM32F407VET6_OTA\03_STM32F407VET6_OTA.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers
