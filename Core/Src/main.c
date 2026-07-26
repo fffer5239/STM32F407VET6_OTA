@@ -76,6 +76,8 @@ int main(void)
 
   /* USER CODE BEGIN Init */
 
+  SCB->VTOR = 0x0800C000;
+
   /* USER CODE END Init */
 
   /* Configure the system clock */
@@ -97,7 +99,7 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-    printf("Hello World!\n");
+    printf("Hello World APP!\n");
     HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
     HAL_Delay(1000);
     /* USER CODE BEGIN 3 */
