@@ -90,6 +90,7 @@ int main(void)
   MX_USART1_UART_Init();
   /* USER CODE BEGIN 2 */
   // 跳转到 APP
+  printf("Hello World Bootloader!\n");
   Bootloader_JumpToApp();
   /* USER CODE END 2 */
 
@@ -100,6 +101,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    printf("err!\n");
   }
   /* USER CODE END 3 */
 }
