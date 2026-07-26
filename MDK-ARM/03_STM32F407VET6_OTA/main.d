@@ -31,3 +31,4 @@
 03_stm32f407vet6_ota\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
 03_stm32f407vet6_ota\main.o: ../Core/Inc/usart.h
 03_stm32f407vet6_ota\main.o: ../Core/Inc/gpio.h
+03_stm32f407vet6_ota\main.o: ..\BSP\app\app_config.h
